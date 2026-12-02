@@ -1,0 +1,10 @@
+{
+  "name": "LIFE OS",
+  "short_name": "LIFE OS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111416",
+  "theme_color": "#171a1c",
+  "description": "A practical offline-first personal operating system.",
+  "icons": []
+}
